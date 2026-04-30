@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College AI Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Content for demonstration -->
+    <div class="democontent">
+        <h1>Welcome to Allenhouse College</h1>
+        <p>This is a demonstration of the floating AI assistant UI.</p>
+    </div>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container">
+        <!-- Chat Panel -->
+        <div class="chat-panel" id="chatPanel">
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <h2><i class="fa-solid fa-robot"></i> College AI Assistant</h2>
+                        <p>Ask about courses, fees, placements</p>
+                    </div>
+                </div>
+                <button class="close-btn" id="closeBtn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="chat-body" id="chatBody">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! Welcome to Allenhouse College. How can I help you today?
+                    </div>
+                </div>
+                
+                <!-- Typing Indicator (Hidden by default) -->
+                <div class="message bot-message typing-indicator-container" id="typingIndicator">
+                    <div class="message-content typing-indicator">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suggestion Chips -->
+            <div class="suggestion-chips" id="suggestionChips">
+                <button class="chip">Courses</button>
+                <button class="chip">Fees</button>
+                <button class="chip">Placements</button>
+                <button class="chip">Hostel</button>
+            </div>
+
+            <div class="chat-footer">
+                <div class="input-container">
+                    <input type="text" id="chatInput" placeholder="Ask something...">
+                    <button id="sendBtn" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Button -->
+        <button class="floating-btn" id="floatingBtn">
+            <i class="fa-solid fa-comment-dots icon-default"></i>
+            <i class="fa-solid fa-xmark icon-active"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
