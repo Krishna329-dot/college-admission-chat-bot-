@@ -1,4 +1,4 @@
-# ?? College Admission AI Chatbot
+College Admission AI Chatbot
 
 A professional, RAG-based (Retrieval-Augmented Generation) AI assistant designed for college admission support. This chatbot acts as a friendly Reception Manager, helping students and parents with queries regarding courses, fees, placements, and more.
 
@@ -18,9 +18,9 @@ A professional, RAG-based (Retrieval-Augmented Generation) AI assistant designed
 ## ?? Project Structure
 `	ext
 +-- ui/                 # Frontend Chatbot Interface
-¦   +-- index.html      # Main UI structure
-¦   +-- style.css       # Premium glassmorphism styling
-¦   +-- script.js       # Chat logic & TTS integration
+Â¦   +-- index.html      # Main UI structure
+Â¦   +-- style.css       # Premium glassmorphism styling
+Â¦   +-- script.js       # Chat logic & TTS integration
 +-- college_ai/         # Backend Python API
     +-- api.py          # FastAPI server with RAG logic
     +-- ingest.py       # PDF processing & embedding script
